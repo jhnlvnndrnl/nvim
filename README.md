@@ -2,24 +2,7 @@
 
 A complete, modular Lua-based Neovim setup featuring Nightfly colors, file explorer, fuzzy finding, autocompletion, LSP, formatting, Treesitter syntax highlighting, and Git integration — updated for Neovim 0.13+.
 
-## Preview
-
-```text
-┌────────────────────────┬─────────────────────────────────────────────────────────┐
-│ ~/project/             │  components > AsciiSpace.tsx                            │
-│ ▾ src/                 │   1  import React from "react";                         │
-│   ▾ components/        │   2                                                     │
-│      App.tsx          │   3  export function Space() {                          │
-│      Header.tsx       │   4    const radius = 15;                               │
-│    styles.css         │   5    return <canvas />;                               │
-│  package.json         │   6  }                                                  │
-│  README.md            │   ~                                                     │
-├────────────────────────┴─────────────────────────────────────────────────────────┤
-│ NORMAL │  main │ AsciiSpace.tsx                                  utf-8 │ 100%   │
-└──────────────────────────────────────────────────────────────────────────────────┘
-```
-
-### Included Features
+## Included Features
 - **Theme & UI**: `vim-nightfly-guicolors`, `lualine.nvim`, `nvim-web-devicons`
 - **Navigation & Search**: `nvim-tree.lua`, `telescope.nvim` (+ `telescope-fzf-native`), `vim-tmux-navigator`, `vim-maximizer`
 - **Editing**: `vim-surround`, `vim-ReplaceWithRegister`, `Comment.nvim`, `nvim-autopairs`, `nvim-ts-autotag`
